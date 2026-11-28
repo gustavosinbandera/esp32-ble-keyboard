@@ -1,0 +1,14 @@
+build/
+build-*/
+managed_components/
+sdkconfig.old
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.key
+*private*.pem
+*.keystore
+*.jks
+.DS_Store
